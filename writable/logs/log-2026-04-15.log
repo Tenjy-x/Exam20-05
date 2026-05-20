@@ -1,0 +1,764 @@
+CRITICAL - 2026-04-15 07:40:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "about.php"
+[Method: GET, Route: about]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Home.php(14): view()
+ 4 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Home->about()
+ 5 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 07:49:29 --> TypeError: App\Controllers\Home::about(): Return value must be of type int, string returned
+[Method: GET, Route: about]
+in APPPATH/Controllers/Home.php on line 15.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Home->about()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 07:49:29 --> TypeError: App\Controllers\Home::about(): Return value must be of type int, string returned
+[Method: GET, Route: about]
+in APPPATH/Controllers/Home.php on line 15.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Home->about()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 07:49:32 --> TypeError: App\Controllers\Home::about(): Return value must be of type int, string returned
+[Method: GET, Route: about]
+in APPPATH/Controllers/Home.php on line 15.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Home->about()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:09:06 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:09:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:22:43 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:22:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:28:03 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:28:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:28:03 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:28:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:28:07 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:28:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:28:55 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:28:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:28:56 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:28:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:30:19 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:30:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:30:20 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:30:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:30:21 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:30:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:30:21 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:30:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:30:21 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:30:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:30:22 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:30:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 08:33:37 --> Error: Class "CodeIgniter\Database\MySQL\Connection" not found
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/Database.php on line 147.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Model.php(150): CodeIgniter\Database\Config::connect()
+ 4 APPPATH/Controllers/Produit.php(16): CodeIgniter\Model->__construct()
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 08:33:42 --> Error: Class "CodeIgniter\Database\MySQL\Connection" not found
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/Database.php on line 147.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Model.php(150): CodeIgniter\Database\Config::connect()
+ 4 APPPATH/Controllers/Produit.php(16): CodeIgniter\Model->__construct()
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-04-15 08:33:57 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+#6 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(951): App\Controllers\Produit->index()
+#7 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#8 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/tendry/itu/S4/MR_ROJO/SI/DossierV/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-04-15 08:33:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 08:35:35 --> ErrorException: Undefined variable $data
+[Method: GET, Route: produits]
+in APPPATH/Views/Produits.php on line 12.
+ 1 APPPATH/Views/Produits.php(12): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Views/Produits.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Produit.php(18): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 08:36:18 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: produits]
+in APPPATH/Views/Produits.php on line 13.
+ 1 APPPATH/Views/Produits.php(13): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/tendry/itu/S4/MR_ROJO/SI/DossierV/app/Views/Produits.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Produit.php(18): view()
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-04-15 08:39:09 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: produits]
+in SYSTEMPATH/Database/BaseConnection.php on line 1125.
+ 1 SYSTEMPATH/Model.php(601): CodeIgniter\Database\BaseConnection->table()
+ 2 SYSTEMPATH/Model.php(240): CodeIgniter\Model->builder()
+ 3 SYSTEMPATH/BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 4 APPPATH/Controllers/Produit.php(17): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Produit->index()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
